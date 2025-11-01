@@ -55,7 +55,7 @@ export function Hero() {
           </span>
         </h1>
         <p className="text-base sm:text-lg md:text-xl text-gray-300 mb-8 sm:mb-12 max-w-2xl mx-auto leading-relaxed px-4">
-          ProductJoy.market helps startups grow from first users to loyal communities. From launch campaigns to paid ads, we make your brand seen, loved, and remembered.
+          Helping startups grow from first users to loyal communities. Launch campaigns, paid ads, and content that make your brand seen, loved, and remembered.
         </p>
         <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center items-center px-4">
           <Button 
